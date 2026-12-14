@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "cursed-eyes",
+	"version": "${version}",
+	"name": "Cursed Eyes",
+	"description": "Client-side roleplay mod for a cursed-vision character who keeps their eyes closed and perceives nearby life through other senses.",
+	"authors": [
+		"Kabum"
+	],
+	"license": "MIT",
+	"icon": "assets/cursed-eyes/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.cursedeyes.CursedEyesMod"
+		],
+		"modmenu": [
+			"com.cursedeyes.compat.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "cursed-eyes.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": ">=21.0.0"
+	}
+}

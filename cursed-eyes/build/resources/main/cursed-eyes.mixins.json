@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "com.cursedeyes.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"EntityRendererMixin",
+		"FogRendererMixin",
+		"GameRendererMixin",
+		"LightmapMixin",
+		"LivingEntityRendererMixin",
+		"MinecraftMixin",
+		"SkyRendererMixin",
+		"SoundEngineMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
